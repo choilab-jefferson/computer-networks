@@ -2,23 +2,41 @@
 
 ## Computer Networks with Python
 
-A hands-on, notebook-based open course covering layered architecture, IPv4 CIDR subnetting, TCP/UDP, loopback socket programming, Bellman–Ford distance vector routing, HTTP/DNS parsing, congestion control (AIMD), and HMAC security.
+Layered architecture, IPv4 CIDR subnetting, TCP/UDP, sockets, routing, HTTP/DNS, AIMD, and HMAC.
 
-> **Copyright & Open License:** All text, Python code, exercises, and simulations in this repository are **newly authored original works** prepared for open public release. No third-party textbook text, publisher figures, or student records are included.
-> - Code: **MIT License**
-> - Narrative & diagrams: **CC BY 4.0**
-> - Course page: [https://qradiomics.com/courses/computer-networks/](https://qradiomics.com/courses/computer-networks/)
+> **Copyright & Open License:** All text, Python code, exercises, and generated figures in this repository are **newly authored original works** prepared for open public release. No third-party textbook text, publisher figures, vendor lab manuals, or student records are included.
+> - Code: **MIT License** · Narrative & diagrams: **CC BY 4.0**
+> - Web Lecture Notes: [https://qradiomics.com/courses/computer-networks/#lecture-notes](https://qradiomics.com/courses/computer-networks/#lecture-notes)
 > - *Historical curriculum reference: VSU CSCI 445 / 545 (Fall 2020)*
+
+
+### Module 1 — Architecture & Addressing
 
 | Chapter | What you learn |
 |---|---|
-| [1. Layered Architecture & Encapsulation](Chapter01_Layered_Architecture_and_Encapsulation.ipynb) | OSI vs. TCP/IP stack, PDU framing, header overhead |
-| [2. IPv4 Addressing & CIDR Subnetting](Chapter02_IP_Addressing_and_Subnetting.ipynb) | ipaddress module, network/broadcast, subnet splitting |
-| [3. Transport Layer: TCP vs. UDP](Chapter03_Transport_Layer_TCP_and_UDP.ipynb) | Checksum integrity, 3-way handshake state machine, RTT |
-| [4. Socket Programming (Loopback Echo)](Chapter04_Socket_Programming_Loopback.ipynb) | Real TCP client/server on 127.0.0.1 using Python sockets |
-| [5. Routing: Bellman–Ford (Distance Vector)](Chapter05_Routing_and_Distance_Vector.ipynb) | Iterative routing table convergence across routers |
-| [6. Application Layer: HTTP & DNS Concepts](Chapter06_Application_Layer_HTTP_and_DNS.ipynb) | Parsing raw HTTP/1.1 messages and simulating a DNS cache |
-| [7. Congestion Control & Security Basics](Chapter07_Network_Security_and_Congestion.ipynb) | TCP AIMD cwnd simulation and HMAC message authentication |
+| [Layered Architecture](Chapter01_Layered_Architecture_and_Encapsulation.ipynb) | PDU encapsulation & header overhead |
+| [IPv4 & CIDR Subnetting](Chapter02_IP_Addressing_and_Subnetting.ipynb) | `ipaddress` module, splitting `/24` into `/26` |
+
+### Module 2 — Transport & Sockets
+
+| Chapter | What you learn |
+|---|---|
+| [TCP vs. UDP](Chapter03_Transport_Layer_TCP_and_UDP.ipynb) | 16-bit checksum, 3-way handshake |
+| [Loopback Socket Echo](Chapter04_Socket_Programming_Loopback.ipynb) | Real offline TCP server/client on `127.0.0.1` |
+
+### Module 3 — Routing & Application Layer
+
+| Chapter | What you learn |
+|---|---|
+| [Bellman–Ford Routing](Chapter05_Routing_and_Distance_Vector.ipynb) | Iterative distance-vector convergence |
+| [HTTP & DNS Concepts](Chapter06_Application_Layer_HTTP_and_DNS.ipynb) | HTTP/1.1 parser & TTL-aware DNS cache |
+
+### Module 4 — Congestion Control & Security
+
+| Chapter | What you learn |
+|---|---|
+| [Congestion Control (AIMD)](Chapter07_Congestion_Control_AIMD.ipynb) | TCP slow start & sawtooth `cwnd` plot |
+| [Message Authentication (HMAC)](Chapter08_Message_Authentication_HMAC.ipynb) | HMAC-SHA256 & constant-time compare |
 
 ## Running the notebooks
 
@@ -26,15 +44,16 @@ A hands-on, notebook-based open course covering layered architecture, IPv4 CIDR 
 
 | Chapter | |
 |---|---|
-| 1. Layered Architecture & Encapsulation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter01_Layered_Architecture_and_Encapsulation.ipynb) |
-| 2. IPv4 Addressing & CIDR Subnetting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter02_IP_Addressing_and_Subnetting.ipynb) |
-| 3. Transport Layer: TCP vs. UDP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter03_Transport_Layer_TCP_and_UDP.ipynb) |
-| 4. Socket Programming (Loopback Echo) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter04_Socket_Programming_Loopback.ipynb) |
-| 5. Routing: Bellman–Ford (Distance Vector) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter05_Routing_and_Distance_Vector.ipynb) |
-| 6. Application Layer: HTTP & DNS Concepts | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter06_Application_Layer_HTTP_and_DNS.ipynb) |
-| 7. Congestion Control & Security Basics | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter07_Network_Security_and_Congestion.ipynb) |
+| Module 1: Layered Architecture | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter01_Layered_Architecture_and_Encapsulation.ipynb) |
+| Module 1: IPv4 & CIDR Subnetting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter02_IP_Addressing_and_Subnetting.ipynb) |
+| Module 2: TCP vs. UDP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter03_Transport_Layer_TCP_and_UDP.ipynb) |
+| Module 2: Loopback Socket Echo | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter04_Socket_Programming_Loopback.ipynb) |
+| Module 3: Bellman–Ford Routing | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter05_Routing_and_Distance_Vector.ipynb) |
+| Module 3: HTTP & DNS Concepts | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter06_Application_Layer_HTTP_and_DNS.ipynb) |
+| Module 4: Congestion Control (AIMD) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter07_Congestion_Control_AIMD.ipynb) |
+| Module 4: Message Authentication (HMAC) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/computer-networks/blob/main/Chapter08_Message_Authentication_HMAC.ipynb) |
 
-Local execution is also supported:
+Local execution:
 
 ```bash
 git clone https://github.com/choilab-jefferson/computer-networks.git
