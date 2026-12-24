@@ -4,8 +4,7 @@
 
 Layered architecture, IPv4 CIDR subnetting, TCP/UDP, sockets, routing, HTTP/DNS, AIMD, and HMAC.
 
-> **Copyright & Open License:** All text, Python code, exercises, and generated figures in this repository are **newly authored original works** prepared for open public release. No third-party textbook text, publisher figures, vendor lab manuals, or student records are included.
-> - Code: **MIT License** · Narrative & diagrams: **CC BY 4.0**
+> **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/computer-networks/#lecture-notes](https://qradiomics.com/courses/computer-networks/#lecture-notes)
 > - *Historical curriculum reference: VSU CSCI 445 / 545 (Fall 2020)*
 
