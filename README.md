@@ -10,28 +10,28 @@ Layered architecture, IPv4 CIDR subnetting, TCP/UDP, sockets, routing, HTTP/DNS,
 > - *Historical curriculum reference: VSU CSCI 445 / 545 (Fall 2020)*
 
 
-### Module 1 — Architecture & Addressing
+### Module 1: Architecture & Addressing
 
 | Chapter | What you learn |
 |---|---|
 | [Layered Architecture](Chapter01_Layered_Architecture_and_Encapsulation.ipynb) | PDU encapsulation & header overhead |
 | [IPv4 & CIDR Subnetting](Chapter02_IP_Addressing_and_Subnetting.ipynb) | `ipaddress` module, splitting `/24` into `/26` |
 
-### Module 2 — Transport & Sockets
+### Module 2: Transport & Sockets
 
 | Chapter | What you learn |
 |---|---|
 | [TCP vs. UDP](Chapter03_Transport_Layer_TCP_and_UDP.ipynb) | 16-bit checksum, 3-way handshake |
 | [Loopback Socket Echo](Chapter04_Socket_Programming_Loopback.ipynb) | Real offline TCP server/client on `127.0.0.1` |
 
-### Module 3 — Routing & Application Layer
+### Module 3: Routing & Application Layer
 
 | Chapter | What you learn |
 |---|---|
 | [Bellman–Ford Routing](Chapter05_Routing_and_Distance_Vector.ipynb) | Iterative distance-vector convergence |
 | [HTTP & DNS Concepts](Chapter06_Application_Layer_HTTP_and_DNS.ipynb) | HTTP/1.1 parser & TTL-aware DNS cache |
 
-### Module 4 — Congestion Control & Security
+### Module 4: Congestion Control & Security
 
 | Chapter | What you learn |
 |---|---|
