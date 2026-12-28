@@ -6,7 +6,6 @@ Layered architecture, IPv4 CIDR subnetting, TCP/UDP, sockets, routing, HTTP/DNS,
 
 > **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/computer-networks/#lecture-notes](https://qradiomics.com/courses/computer-networks/#lecture-notes)
-> - *Historical curriculum reference: VSU CSCI 445 / 545 (Fall 2020)*
 
 
 ### Module 1: Architecture & Addressing
